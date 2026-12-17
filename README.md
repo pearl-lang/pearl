@@ -2,25 +2,6 @@
 
 ![image](https://raw.githubusercontent.com/pearl-lang/logo/refs/heads/main/pearl_logo.png)
 
-> [!NOTE]
-> - add scripts directory for release builds.
-> - add CI/CD pipelines for testing and releases.
-> - add more documentation and examples.
-> - add sha256sum generator script for release builds.
-
-# Getting started with pearl language
-
-## Build from source
-
-Get the source.
-```sh
-git clone "https://github.com/pearl-lang/pearl.git"
-cd "pearl"
-./build.sh
-```
-
-### Let's compile the compiler
-
 # Contributing
 Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
 
